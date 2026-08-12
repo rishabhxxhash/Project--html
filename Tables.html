@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tables - HTML</title>
+    <style>
+        table {
+            width: 80%;
+            border-collapse: collapse;
+            margin: 20px auto;
+            font-family: Arial, sans-serif;
+        }
+
+        th,
+        td {
+            border: 1px solid #333;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #333;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        tr:hover {
+            background-color: #ddd;
+        }
+    
+    </style>
+</head>
+
+<body>
+    <h1>Tables in HTML </h1>
+
+    <table>
+        <thead>
+            <!-- header of the table -->
+            <tr>
+                <th>Name</th>
+                <th>Role</th>
+                <th>salary</th>
+                <th>bonus</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <!--  body of the table -->
+            <tr>
+                <td>Rishabh</td>
+                <td>Developer</td>
+                <td>$50,000</td>
+                <td>$5,000</td>
+            </tr>
+            <tr>
+                <td>John</td>
+                <td>Designer</td>
+                <td>$45,000</td>
+                <td>$4,500</td>
+            </tr>
+            <tr>
+                <td>Sarah</td>
+                <td>Manager</td>
+                <td>$60,000</td>
+                <td>$6,000</td>
+            </tr>
+            <tr>
+                <td colspan="2">Total</td>
+                <td>$155,000</td>
+                <td>$15,500</td>
+            </tr>
+
+        </tbody>
+
+    </table>
+</body>
+
+</html>

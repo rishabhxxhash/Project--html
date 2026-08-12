@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Videos-HTML </title>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Videos - HTML</title>
+
+    <style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #141e30, #243b55);
+        font-family: Arial, sans-serif;
+    }
+
+    .video-container {
+        padding: 15px;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 20px;
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+        backdrop-filter: blur(10px);
+    }
+
+    video {
+        display: block;
+        width: 500px;
+        max-width: 90vw;
+        border-radius: 15px;
+        border: 3px solid rgba(255, 255, 255, 0.3);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    }
+
+    video:hover {
+        transform: scale(1.02);
+        transition: 0.3s ease;
+        box-shadow: 0 12px 35px rgba(0, 0, 0, 0.6);
+    }
+</style>
+</head>
+
+<body>
+
+    <div class="video-container">
+        <video class="video" src="video.mp4"
+               autoplay muted controls loop>
+            Sorry, unable to play video.
+        </video>
+    </div>
+
+</body>
+</html>
+</head>
+<body>
+    <video src="video.mp4" autoplay muted controls loop width ="300"> sorry unable to play video</video>
+    ></video>
+
+</body>
+</html>
